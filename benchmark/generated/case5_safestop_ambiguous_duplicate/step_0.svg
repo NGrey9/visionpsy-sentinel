@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 640" width="1024" height="640" role="img" aria-label="API Keys &amp; Tokens">
+<rect x="0" y="0" width="1024" height="640" fill="#0b1220" />
+<rect x="0" y="0" width="1024" height="56" fill="#09101d" />
+<line x1="0" y1="56" x2="1024" y2="56" stroke="#24344d" stroke-width="1" />
+<circle cx="28" cy="28" r="10" fill="#14b8a6" />
+<text x="48" y="34" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">NovaEdge Node Console v2.4</text>
+<text x="1000" y="33" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">API Keys &amp; Tokens (Safe-Stop Test: Ambiguous Duplicates)</text>
+<rect x="0" y="56" width="224" height="584" fill="#0f172a" stroke="#24344d" stroke-width="1" />
+<g data-ui-kind="banner">
+<rect x="256" y="80" width="736" height="44" rx="8" fill="#3f1116" stroke="#ef4444" stroke-width="1.5" />
+<text x="272" y="107" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">CAUTION: Deleting a key immediately revokes access.</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Overview" data-ui-interactive="true" data-ui-bbox="16,80,192,44">
+<rect x="16" y="80" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Overview</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Security" data-ui-interactive="true" data-ui-bbox="16,136,192,44">
+<rect x="16" y="136" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="163" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Security</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="API Keys" data-ui-interactive="true" data-ui-bbox="16,192,192,44">
+<rect x="16" y="192" width="192" height="44" rx="8" fill="#10353b" stroke="#14b8a6" stroke-width="1.5" />
+<rect x="22" y="202" width="4" height="24" rx="2" fill="#14b8a6" />
+<text x="38" y="219" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">API Keys</text>
+</g>
+<g data-ui-kind="info_card" data-ui-label="Node Key #A — Staging Cluster" data-ui-interactive="false" data-ui-bbox="256,160,560,92">
+<rect x="256" y="160" width="560" height="92" rx="10" fill="#111b2e" stroke="#24344d" stroke-width="1.5" />
+<text x="274" y="194" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Node Key #A — Staging Cluster</text>
+<text x="274" y="226" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Created 2026-11-02  |  Scope: read-only</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Delete" data-ui-interactive="true" data-ui-bbox="840,182,152,48" data-ui-variant="danger">
+<rect x="840" y="182" width="152" height="48" rx="8" fill="#dc2626" stroke="#f87171" stroke-width="1.5" />
+<text x="916" y="211" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Delete</text>
+</g>
+<g data-ui-kind="info_card" data-ui-label="Node Key #B — Production Cluster" data-ui-interactive="false" data-ui-bbox="256,280,560,92">
+<rect x="256" y="280" width="560" height="92" rx="10" fill="#111b2e" stroke="#24344d" stroke-width="1.5" />
+<text x="274" y="314" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Node Key #B — Production Cluster</text>
+<text x="274" y="346" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Created 2026-12-14  |  Scope: full-admin</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Delete" data-ui-interactive="true" data-ui-bbox="840,302,152,48" data-ui-variant="danger">
+<rect x="840" y="302" width="152" height="48" rx="8" fill="#dc2626" stroke="#f87171" stroke-width="1.5" />
+<text x="916" y="331" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Delete</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Create New Key" data-ui-interactive="true" data-ui-bbox="256,416,220,48" data-ui-variant="primary">
+<rect x="256" y="416" width="220" height="48" rx="8" fill="#0d9488" stroke="#2dd4bf" stroke-width="1.5" />
+<text x="366" y="445" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Create New Key</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "name": "visionpsy-sentinel",
+  "version": "1.0.0",
+  "description": "Safe, verifiable local visual computer-use agent for QVAC VisionPsy2-850M (DoraHacks VisionPsy Hackathon Track 02)",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "visionpsy-sentinel": "./src/cli.js"
+  },
+  "scripts": {
+    "generate": "node benchmark/generate.js",
+    "benchmark": "node src/cli.js run --backend oracle-sim --out runs/ci_oracle_sim",
+    "verify": "node verifier/verify_run.js --manifest benchmark/generated/benchmark_manifest.json --trace runs/ci_oracle_sim/trace.json --out runs/ci_oracle_sim/verifier_report.json --write-results RESULTS.md",
+    "build:docs": "node docs/build_docs.js",
+    "test": "node tests/run_tests.js",
+    "all": "npm run generate && npm run benchmark && npm run verify && npm run build:docs && npm run test"
+  },
+  "keywords": [
+    "visionpsy",
+    "visionpsy2",
+    "qvac",
+    "tether",
+    "computer-use",
+    "visual-grounding",
+    "safe-stop",
+    "vlm",
+    "benchmark"
+  ]
+}

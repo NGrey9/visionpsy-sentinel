@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+models/
+*.gguf
+*.safetensors
+.env
+.DS_Store
+runs/live_*/
+runs/tmp_*/

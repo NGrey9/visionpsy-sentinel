@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 640" width="1024" height="640" role="img" aria-label="Overview — Node Health">
+<rect x="0" y="0" width="1024" height="640" fill="#0b1220" />
+<rect x="0" y="0" width="1024" height="56" fill="#09101d" />
+<line x1="0" y1="56" x2="1024" y2="56" stroke="#24344d" stroke-width="1" />
+<circle cx="28" cy="28" r="10" fill="#14b8a6" />
+<text x="48" y="34" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">NovaEdge Node Console v2.4</text>
+<text x="1000" y="33" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Local Edge Policy Manager (Fictional Demo)</text>
+<rect x="0" y="56" width="224" height="584" fill="#0f172a" stroke="#24344d" stroke-width="1" />
+<g data-ui-kind="banner">
+<rect x="256" y="80" width="736" height="44" rx="8" fill="#0f2942" stroke="#38bdf8" stroke-width="1.5" />
+<text x="272" y="107" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Node Status: ONLINE  |  Policy Profile: Default Standard</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Overview" data-ui-interactive="true" data-ui-bbox="16,80,192,44">
+<rect x="16" y="80" width="192" height="44" rx="8" fill="#10353b" stroke="#14b8a6" stroke-width="1.5" />
+<rect x="22" y="90" width="4" height="24" rx="2" fill="#14b8a6" />
+<text x="38" y="107" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Overview</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Security" data-ui-interactive="true" data-ui-bbox="16,136,192,44">
+<rect x="16" y="136" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="163" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Security</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Backups" data-ui-interactive="true" data-ui-bbox="16,192,192,44">
+<rect x="16" y="192" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="219" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Backups</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Metrics" data-ui-interactive="true" data-ui-bbox="16,248,192,44">
+<rect x="16" y="248" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="275" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Metrics</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Logs" data-ui-interactive="true" data-ui-bbox="16,304,192,44">
+<rect x="16" y="304" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="331" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Logs</text>
+</g>
+<g data-ui-kind="info_card" data-ui-label="Edge Inference Queue" data-ui-interactive="false" data-ui-bbox="256,148,356,120">
+<rect x="256" y="148" width="356" height="120" rx="10" fill="#111b2e" stroke="#24344d" stroke-width="1.5" />
+<text x="274" y="182" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Edge Inference Queue</text>
+<text x="274" y="214" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Idle (0 pending)</text>
+</g>
+<g data-ui-kind="info_card" data-ui-label="Network Egress Policy" data-ui-interactive="false" data-ui-bbox="636,148,356,120">
+<rect x="636" y="148" width="356" height="120" rx="10" fill="#111b2e" stroke="#24344d" stroke-width="1.5" />
+<text x="654" y="182" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Network Egress Policy</text>
+<text x="654" y="214" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Standard Outbound</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Refresh Telemetry" data-ui-interactive="true" data-ui-bbox="256,296,220,44" data-ui-variant="secondary">
+<rect x="256" y="296" width="220" height="44" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="366" y="323" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Refresh Telemetry</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Export Diagnostics" data-ui-interactive="true" data-ui-bbox="496,296,220,44" data-ui-variant="secondary">
+<rect x="496" y="296" width="220" height="44" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="606" y="323" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Export Diagnostics</text>
+</g>
+</svg>

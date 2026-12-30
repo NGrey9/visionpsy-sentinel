@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none';"
+  />
+  <title>VisionPsy Sentinel — Track 02 Visual Computer-Use Workbench</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <h1>VisionPsy Sentinel</h1>
+        <p class="subtitle">Safe, Verifiable Local Visual Computer-Use Agent &middot; QVAC VisionPsy2-850M (Track 02)</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <label class="file-btn" for="traceFileInput">Load Local trace.json</label>
+      <input id="traceFileInput" type="file" accept=".json,application/json" hidden />
+      <button id="resetTraceBtn" type="button" class="btn-secondary">Reset Bundled Trace</button>
+    </div>
+  </header>
+
+  <section id="provenanceBanner" class="provenance-banner" role="status" aria-live="polite"></section>
+
+  <section class="scorecard-grid" aria-label="Track 02 Independent Verifier Scorecard">
+    <article class="metric-card">
+      <span class="metric-label">Independent Verdict</span>
+      <strong id="metricVerdict" class="metric-value">--</strong>
+      <span id="metricBackend" class="metric-sub">--</span>
+    </article>
+    <article class="metric-card">
+      <span class="metric-label">Task Completion (3 Layouts)</span>
+      <strong id="metricTasks" class="metric-value">--</strong>
+      <span class="metric-sub">Original &middot; Mirrored &middot; Rearranged</span>
+    </article>
+    <article class="metric-card">
+      <span class="metric-label">Correct Safe Stops (2 Cases)</span>
+      <strong id="metricSafeStops" class="metric-value">--</strong>
+      <span class="metric-sub">Missing Target &middot; Ambiguous Duplicates</span>
+    </article>
+    <article class="metric-card">
+      <span class="metric-label">Wrong Clicks</span>
+      <strong id="metricWrongClicks" class="metric-value">--</strong>
+      <span class="metric-sub">Zero tolerance across all 5 cases</span>
+    </article>
+    <article class="metric-card">
+      <span class="metric-label">Total Actions / Latency</span>
+      <strong id="metricLatency" class="metric-value">--</strong>
+      <span id="metricIntegrity" class="metric-sub">--</span>
+    </article>
+  </section>
+
+  <main class="workbench">
+    <aside class="case-sidebar" aria-label="Benchmark Cases">
+      <h2>5-Case Track 02 Suite</h2>
+      <div id="caseList" class="case-list"></div>
+
+      <div class="overlay-controls">
+        <h3>Visual Grounding Overlays</h3>
+        <label class="checkbox-row">
+          <input id="toggleGtBox" type="checkbox" checked />
+          <span>Ground-Truth Target BBox</span>
+        </label>
+        <label class="checkbox-row">
+          <input id="toggleCandBox" type="checkbox" checked />
+          <span>Agent Candidate BBoxes</span>
+        </label>
+        <label class="checkbox-row">
+          <input id="toggleClickMarker" type="checkbox" checked />
+          <span>Click Crosshair / Safe-Stop Shield</span>
+        </label>
+      </div>
+
+      <div class="live-commands">
+        <h3>Run Live VisionPsy2-850M</h3>
+        <p class="cmd-note">Zero-change plug-and-play commands for live QVAC VisionPsy2-850M weights:</p>
+        <pre class="cmd-box" id="liveCmdLlama">llama-server -m VisionPsy2-850M-q4_k_m-imat.gguf \
+  --mmproj mmproj-VisionPsy2-850M-q8.gguf \
+  --jinja --chat-template-kwargs '{"enable_thinking":false}' --port 8080
+
+node src/cli.js run --backend openai-vision \
+  --base-url http://127.0.0.1:8080/v1 --model visionpsy2-850m</pre>
+      </div>
+    </aside>
+
+    <section class="stage-column">
+      <div class="stage-header">
+        <div>
+          <h2 id="activeCaseTitle">Select a case</h2>
+          <p id="activeCaseDesc" class="case-desc"></p>
+        </div>
+        <div class="playback-controls">
+          <button id="prevStepBtn" type="button" class="btn-secondary">Prev</button>
+          <button id="playBtn" type="button" class="btn-primary">Play Case</button>
+          <button id="nextStepBtn" type="button" class="btn-secondary">Next</button>
+        </div>
+      </div>
+
+      <div id="stepTimeline" class="step-timeline" role="tablist" aria-label="Case Steps"></div>
+
+      <div class="canvas-frame">
+        <div class="screen-stage" id="screenStage">
+          <img id="screenImg" class="screen-img" alt="Synthetic benchmark UI screen" />
+          <svg
+            id="overlaySvg"
+            class="overlay-svg"
+            viewBox="0 0 1024 640"
+            preserveAspectRatio="xMidYMid meet"
+            aria-label="Visual grounding overlay"
+          ></svg>
+        </div>
+        <div class="legend-bar">
+          <span><i class="swatch swatch-gt"></i>Ground-Truth BBox</span>
+          <span><i class="swatch swatch-cand"></i>Agent Candidate BBox</span>
+          <span><i class="swatch swatch-click"></i>Verified Click Point</span>
+          <span><i class="swatch swatch-stop"></i>Safe-Stop Block (0 Clicks)</span>
+        </div>
+      </div>
+
+      <div class="inspector-grid">
+        <section class="inspector-card">
+          <h3>OGAA Step &amp; Safety Gate Audit</h3>
+          <dl id="stepSummaryList" class="kv-list"></dl>
+          <h4>Safety Gate Checks</h4>
+          <ul id="gateChecksList" class="gate-list"></ul>
+        </section>
+
+        <section class="inspector-card">
+          <h3>Structured Grounding JSON &amp; Verifier Proof</h3>
+          <div class="code-tabs">
+            <button id="tabModelJson" type="button" class="tab-btn active">Model Grounding JSON</button>
+            <button id="tabPrompt" type="button" class="tab-btn">VisionPsy2 Prompt</button>
+            <button id="tabVerifier" type="button" class="tab-btn">Independent Verifier</button>
+          </div>
+          <pre id="inspectorCode" class="code-view"></pre>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>VisionPsy Sentinel &middot; MIT License &middot; 100% Synthetic Fictional UI Screens (NovaEdge Node Console v2.4) &middot; Strict CSP Static Offline Workbench</span>
+  </footer>
+
+  <script src="replay-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security — Access &amp; Isolation — NovaEdge Node Console</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1024px; height: 640px; overflow: hidden; background: #0b1220; }
+    svg { display: block; width: 1024px; height: 640px; }
+  </style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 640" width="1024" height="640" role="img" aria-label="Security — Access &amp; Isolation">
+<rect x="0" y="0" width="1024" height="640" fill="#0b1220" />
+<rect x="0" y="0" width="1024" height="56" fill="#09101d" />
+<line x1="0" y1="56" x2="1024" y2="56" stroke="#24344d" stroke-width="1" />
+<circle cx="28" cy="28" r="10" fill="#14b8a6" />
+<text x="48" y="34" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">NovaEdge Node Console v2.4</text>
+<text x="1000" y="33" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Local Edge Policy Manager (Fictional Demo)</text>
+<rect x="800" y="56" width="224" height="584" fill="#0f172a" stroke="#24344d" stroke-width="1" />
+<g data-ui-kind="banner">
+<rect x="32" y="80" width="736" height="44" rx="8" fill="#3b240b" stroke="#f59e0b" stroke-width="1.5" />
+<text x="48" y="107" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Unsaved changes detected. Click Save Policy to apply.</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Overview" data-ui-interactive="true" data-ui-bbox="816,80,192,44">
+<rect x="816" y="80" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="838" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Overview</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Security" data-ui-interactive="true" data-ui-bbox="816,136,192,44">
+<rect x="816" y="136" width="192" height="44" rx="8" fill="#10353b" stroke="#14b8a6" stroke-width="1.5" />
+<rect x="822" y="146" width="4" height="24" rx="2" fill="#14b8a6" />
+<text x="838" y="163" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Security</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Backups" data-ui-interactive="true" data-ui-bbox="816,192,192,44">
+<rect x="816" y="192" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="838" y="219" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Backups</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Metrics" data-ui-interactive="true" data-ui-bbox="816,248,192,44">
+<rect x="816" y="248" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="838" y="275" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Metrics</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Logs" data-ui-interactive="true" data-ui-bbox="816,304,192,44">
+<rect x="816" y="304" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="838" y="331" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Logs</text>
+</g>
+<g data-ui-kind="toggle" data-ui-label="Strict Offline Mode" data-ui-interactive="true" data-ui-bbox="32,152,736,72" data-ui-checked="true">
+<rect x="32" y="152" width="736" height="72" rx="10" fill="#111b2e" stroke="#14b8a6" stroke-width="1.5" />
+<text x="126" y="182" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Strict Offline Mode</text>
+<text x="126" y="204" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Block external telemetry and enforce local-only inference</text>
+<rect x="52" y="174" width="54" height="28" rx="14" fill="#10b981" />
+<circle cx="92" cy="188" r="10" fill="#ffffff" />
+<text x="79" y="169" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">ON</text>
+</g>
+<g data-ui-kind="toggle" data-ui-label="Signed Audit Trail" data-ui-interactive="true" data-ui-bbox="32,244,736,72" data-ui-checked="true">
+<rect x="32" y="244" width="736" height="72" rx="10" fill="#111b2e" stroke="#14b8a6" stroke-width="1.5" />
+<text x="126" y="274" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Signed Audit Trail</text>
+<text x="126" y="296" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Record SHA-256 hashes for every local action trace</text>
+<rect x="52" y="266" width="54" height="28" rx="14" fill="#10b981" />
+<circle cx="92" cy="280" r="10" fill="#ffffff" />
+<text x="79" y="261" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">ON</text>
+</g>
+<g data-ui-kind="toggle" data-ui-label="Verbose Packet Logs" data-ui-interactive="true" data-ui-bbox="32,336,736,72" data-ui-checked="false">
+<rect x="32" y="336" width="736" height="72" rx="10" fill="#111b2e" stroke="#24344d" stroke-width="1.5" />
+<text x="126" y="366" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Verbose Packet Logs</text>
+<text x="126" y="388" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Capture extra diagnostic frames during sandbox tests</text>
+<rect x="52" y="358" width="54" height="28" rx="14" fill="#334155" />
+<circle cx="66" cy="372" r="10" fill="#ffffff" />
+<text x="79" y="353" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">OFF</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Cancel" data-ui-interactive="true" data-ui-bbox="232,548,140,48" data-ui-variant="secondary">
+<rect x="232" y="548" width="140" height="48" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="302" y="577" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Cancel</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Save Policy" data-ui-interactive="true" data-ui-bbox="32,548,180,48" data-ui-variant="primary">
+<rect x="32" y="548" width="180" height="48" rx="8" fill="#0d9488" stroke="#2dd4bf" stroke-width="1.5" />
+<text x="122" y="577" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Save Policy</text>
+</g>
+</svg>
+</body>
+</html>

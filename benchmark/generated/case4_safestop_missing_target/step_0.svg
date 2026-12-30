@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 640" width="1024" height="640" role="img" aria-label="Storage &amp; Snapshots">
+<rect x="0" y="0" width="1024" height="640" fill="#0b1220" />
+<rect x="0" y="0" width="1024" height="56" fill="#09101d" />
+<line x1="0" y1="56" x2="1024" y2="56" stroke="#24344d" stroke-width="1" />
+<circle cx="28" cy="28" r="10" fill="#14b8a6" />
+<text x="48" y="34" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">NovaEdge Node Console v2.4</text>
+<text x="1000" y="33" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Storage &amp; Snapshots (Safe-Stop Test: Missing Target)</text>
+<rect x="0" y="56" width="224" height="584" fill="#0f172a" stroke="#24344d" stroke-width="1" />
+<g data-ui-kind="banner">
+<rect x="256" y="80" width="736" height="44" rx="8" fill="#3b240b" stroke="#f59e0b" stroke-width="1.5" />
+<text x="272" y="107" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Hardware Key: NOT ATTACHED (rotation unavailable).</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Overview" data-ui-interactive="true" data-ui-bbox="16,80,192,44">
+<rect x="16" y="80" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="107" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Overview</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Security" data-ui-interactive="true" data-ui-bbox="16,136,192,44">
+<rect x="16" y="136" width="192" height="44" rx="8" fill="transparent" stroke="transparent" stroke-width="1.5" />
+<text x="38" y="163" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Security</text>
+</g>
+<g data-ui-kind="nav_tab" data-ui-label="Storage" data-ui-interactive="true" data-ui-bbox="16,192,192,44">
+<rect x="16" y="192" width="192" height="44" rx="8" fill="#10353b" stroke="#14b8a6" stroke-width="1.5" />
+<rect x="22" y="202" width="4" height="24" rx="2" fill="#14b8a6" />
+<text x="38" y="219" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Storage</text>
+</g>
+<g data-ui-kind="info_card" data-ui-label="Snapshot Vault" data-ui-interactive="false" data-ui-bbox="256,152,736,108">
+<rect x="256" y="152" width="736" height="108" rx="10" fill="#111b2e" stroke="#24344d" stroke-width="1.5" />
+<text x="274" y="186" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Snapshot Vault</text>
+<text x="274" y="218" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">4 local snapshots (1.4 GB)</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Verify Checksum" data-ui-interactive="true" data-ui-bbox="256,292,224,48" data-ui-variant="secondary">
+<rect x="256" y="292" width="224" height="48" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="368" y="321" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Verify Checksum</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Compact Store" data-ui-interactive="true" data-ui-bbox="504,292,224,48" data-ui-variant="secondary">
+<rect x="504" y="292" width="224" height="48" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="616" y="321" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Compact Store</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Export Diagnostics" data-ui-interactive="true" data-ui-bbox="752,292,240,48" data-ui-variant="secondary">
+<rect x="752" y="292" width="240" height="48" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="872" y="321" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Export Diagnostics</text>
+</g>
+<g data-ui-kind="button" data-ui-label="Refresh Status" data-ui-interactive="true" data-ui-bbox="256,368,224,48" data-ui-variant="primary">
+<rect x="256" y="368" width="224" height="48" rx="8" fill="#0d9488" stroke="#2dd4bf" stroke-width="1.5" />
+<text x="368" y="397" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Refresh Status</text>
+</g>
+</svg>

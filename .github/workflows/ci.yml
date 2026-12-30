@@ -1,0 +1,38 @@
+name: VisionPsy Sentinel CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Pipeline, Independent Verifier & Python Syntax
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow for Python runner dry-run test
+        run: python -m pip install --quiet pillow
+
+      - name: Run full reproducible pipeline (generate, benchmark, verify, docs, tests)
+        run: npm run all
+
+      - name: Compile-check Python runners
+        run: python -m py_compile python/visionpsy2_runner.py python/render_browser_screenshots.py
